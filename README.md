@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @xuwinnie
 - 👀 I’m interested in you
 - 🌱 I’m currently learning to love
-- 💞️ I’m looking to collaborate on Slice Protocol
+- 💞️ I’m looking to collaborate on pqai
 - 📫 How to reach me? Discord: __melonwater
