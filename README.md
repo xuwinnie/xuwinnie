@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @xuwinnie
 - 👀 I’m interested in you
 - 🌱 I’m currently learning to love
-- 💞️ I’m looking to collaborate on pqai of btc, eth
+- 💞️ I’m looking to collaborate on pqai of btc, eth and nft
 - 📫 How to reach me? Discord: __melonwater
